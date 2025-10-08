@@ -1,0 +1,125 @@
+div {
+  font-family: Arial;
+  margin: 0;
+}
+.fb-flex {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding-top: 76px;
+  padding-bottom: 164px;
+  background-color: rgb(240, 242, 245);
+}
+.fb-div {
+  padding-right: 87px;
+}
+.fb-title {
+  font-size: 52px;
+  font-weight: bold;
+  margin-bottom: 17px;
+  color: rgb(8, 102, 255);
+}
+.fb-desc {
+  font-size: 28px;
+}
+.db {
+  width: 500px;
+  padding-top: 55px;
+}
+.fb-details-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.fb-box-details {
+  width: 325px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.2);
+  padding: 22px;
+  border-radius: 5px;
+  margin-bottom: 32px;
+  background-color: white;
+}
+.login-div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.email {
+  font-size: 16px;
+  height: 45px;
+  padding-left: 13px;
+  padding-right: 13px;
+  margin-bottom: 10px;
+  border: 1px solid rgb(218, 216, 216);
+  border-radius: 5px;
+}
+.password {
+  font-size: 16px;
+  height: 45px;
+  padding-left: 13px;
+  padding-right: 13px;
+  margin-bottom: 10px;
+  border: 1px solid rgb(218, 216, 216);
+  border-radius: 5px;
+}
+.login-btn {
+  font-size: 16px;
+  height: 45px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 17px;
+  font-weight: bold;
+  color: white;
+  background-color: rgb(8, 102, 255);
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.login-btn:hover {
+  opacity: 0.9;
+}
+.fp-div {
+  display: flex;
+  justify-content: center;
+  font-size: 15px;
+  height: 45px;
+  border-bottom: 1px solid rgb(218, 216, 216);
+  margin-bottom: 20px;
+  color: rgb(8, 102, 255);
+  cursor: pointer;
+}
+.fp-div:hover {
+  text-decoration: underline;
+}
+.create-acc-div {
+  display: flex;
+  justify-content: center;
+}
+.create-acc {
+  height: 45px;
+  width: 200px;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: rgb(66, 183, 42);
+  cursor: pointer;
+}
+.create-acc:hover {
+  background-color: rgb(62, 171, 40);
+}
+.business-acc {
+  font-size: 15px;
+}
+.cp-style {
+  font-weight: bold;
+  cursor: pointer;
+}
+.cp-style:hover {
+  text-decoration: underline;
+}
+ 
+
+
